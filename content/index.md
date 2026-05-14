@@ -33,11 +33,4 @@ Kiến thức về các công cụ hỗ trợ và tiện ích cài đặt.
 |---------|---------|---------|
 | [Danh sách công cụ](tools/tools-list.md) | Tổng hợp các công cụ hỗ trợ thiết kế như PlantUML và DBML. | 2026-05-13 |
 
-## 1631-project
 
-Dự án 1631 Trial Tokyo: Tổng quan, quy trình phát triển và kiến trúc.
-
-| Article | Summary | Updated |
-|---------|---------|---------|
-| [Tổng quan dự án 1631 Trial Tokyo](1631-project/overview.md) | Tổng quan hệ thống, kiến trúc và phân bổ repo của dự án 1631 Trial Tokyo. | 2026-05-14 |
-| [Quy trình phát triển dự án 1631](1631-project/development-workflow.md) | Vòng đời task, chiến lược branch, commit và luồng PR/MR. | 2026-05-14 |

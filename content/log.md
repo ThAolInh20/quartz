@@ -19,5 +19,4 @@
 ## [2026-05-13] lint | 0 issues found, 0 auto-fixed
 ## [2026-05-13] lint | 2 issues found, 1 auto-fixed
 ## [2026-05-13] delete | Hướng dẫn cài đặt Office
-## [2026-05-14] ingest | Tổng quan dự án 1631 Trial Tokyo
-## [2026-05-14] ingest | Quy trình phát triển dự án 1631
+
